@@ -20,7 +20,7 @@ The build covers networking, compute, DNS, the web server, TLS, server hardening
 
 ## 2. Architecture Diagram
 
-![Architecture diagram](diagram/architecture.gif)
+![Architecture diagram](Diagram/link-creators-club-architecture-v2.gif)
 
 Traffic flow:
 
@@ -68,7 +68,7 @@ VPC Flow Logs capture all traffic in the VPC and ship it to an S3 bucket for aud
 10. Hardening. I set `server_tokens off` in Nginx so response headers no longer reveal the server version.
 11. Testing. I ran an external vulnerability scan on Pentest-Tools.com.
 
-Full commands for every step: [docs/deployment-guide.md](docs/deployment-guide.md)
+Full commands for every step: [Deployment guide](Docs/Deployment%20guide.md)
 
 ---
 
