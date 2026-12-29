@@ -116,11 +116,11 @@ This is a single-server build. For a larger production load I would:
 ```
 .
 ├── README.md
-├── diagram/
-│   └── architecture.gif
-├── docs/
-│   └── deployment-guide.md
-└── screenshots/
+├── Diagram/
+│   └── link-creators-club-architecture-v2.gif
+├── Docs/
+│   └── Deployment guide.md
+└── Screenshots/
 ```
 
 ---
