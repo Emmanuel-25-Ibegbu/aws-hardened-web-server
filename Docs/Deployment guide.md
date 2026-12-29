@@ -1,4 +1,4 @@
-# Deployment Guide: Link Creators Club Web Platform
+# Deployment Guide: Hardened Web Server on AWS
 
 This guide walks through the full build in order. Each step shows what I did and why.
 

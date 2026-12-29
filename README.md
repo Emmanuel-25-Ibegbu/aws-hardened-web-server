@@ -1,8 +1,8 @@
-# Link Creators Club Web Platform on AWS
+# Cloud Security in Action: Deploying a Hardened Web Server on AWS
 
 A secure, production web server on AWS for The Link Creators Club | London. One Ubuntu EC2 instance runs Nginx inside a custom VPC, served over HTTPS on a custom domain, with network traffic logged to S3.
 
-Live site: [linkcreatorsclub.nuel.site](https://linkcreatorsclub.nuel.site)
+Site: [linkcreatorsclub.nuel.site](https://linkcreatorsclub.nuel.site) (taken down because the project is completed)
 
 ---
 
@@ -14,7 +14,7 @@ The build covers networking, compute, DNS, the web server, TLS, server hardening
 
 - Completed: July 20, 2026
 - Region: us-east-1 (single zone, us-east-1a)
-- Status: Live
+- Status: Completed, site taken down
 
 ---
 
@@ -89,7 +89,7 @@ Full commands for every step: [Deployment guide](Docs/Deployment%20guide.md)
 
 ## 6. Result
 
-The site is live over HTTPS on all three hostnames. Certificates renew on their own.
+The site ran over HTTPS on all three hostnames, with automatic certificate renewal.
 
 The external scan on Pentest-Tools.com returned a low-risk profile:
 
@@ -104,7 +104,7 @@ The external scan on Pentest-Tools.com returned a low-risk profile:
 
 This is a single-server build. For a larger production load I would:
 
-- Limit SSH (port 22) to my own IP, or replace SSH with AWS Systems Manager Session Manager. It is open to 0.0.0.0/0 right now.
+- Limit SSH (port 22) to my own IP, or close it and use AWS Systems Manager Session Manager. I opened it to all IPs so I could log in from my laptop during the build.
 - Add failover. One instance in one zone has none. I built a highly available version with a load balancer and auto scaling in a separate project.
 - Add automated backups with scheduled EBS snapshots or an AMI.
 - Add CloudWatch alarms for server health.
